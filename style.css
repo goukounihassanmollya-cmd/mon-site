@@ -1,0 +1,337 @@
+body {
+  background: #111;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+nav {
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: cyan;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+nav {
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: cyan;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+body {
+  background: linear-gradient(120deg, #020024, #090979, #00d4ff);
+  color: white;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+nav {
+  background: rgba(0,0,0,0.4);
+  padding: 15px;
+}
+
+nav a {
+  color: #00ffff;
+  margin: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+h1 {
+  margin-top: 40px;
+}
+
+button {
+  background: #00ffff;
+  border: none;
+  padding: 14px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: yellow;
+}
+button {
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+input[type="text"] {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  margin-right: 10px;
+}
+
+form button {
+  background: #ff00ff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #ffff00;
+  color: black;
+}
+
+#message {
+  margin-top: 10px;
+  font-weight: bold;
+  color: yellow;
+}
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  text-align: center;
+  
+  /* Fond animé */
+  background: linear-gradient(270deg, #ff00ff, #00ffff, #ffff00, #ff0000);
+  background-size: 800% 800%;
+  animation: gradientBG 15s ease infinite;
+}
+
+/* Animation du dégradé */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+h1 {
+  margin-top: 40px;
+  animation: fadeIn 2s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+button {
+  background: #00ffff;
+  border: none;
+  padding: 14px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px yellow;
+}
+img {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+nav a {
+  color: #00ffff;
+  margin: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+  color: yellow;
+  transform: scale(1.2);
+}
+h1 {
+  position: relative;
+  color: cyan;
+}
+
+h1::after, h1::before {
+  content: "Bienvenue sur mon site";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  overflow: hidden;
+  color: magenta;
+  clip: rect(0, 900px, 0, 0);
+  animation: glitch 2s infinite linear alternate-reverse;
+}
+
+@keyframes glitch {
+  0% { clip: rect(0, 9999px, 0, 0); transform: translate(0px,0px);}
+  10% { clip: rect(5px, 9999px, 10px, 0); transform: translate(-2px,-2px);}
+  20% { clip: rect(10px, 9999px, 20px, 0); transform: translate(2px,2px);}
+  30% { clip: rect(15px, 9999px, 25px, 0); transform: translate(-2px,2px);}
+  40% { clip: rect(20px, 9999px, 30px, 0); transform: translate(2px,-2px);}
+  50% { clip: rect(0, 9999px, 0, 0); transform: translate(0,0);}
+  100% { clip: rect(0, 9999px, 0, 0); transform: translate(0,0);}
+}
+/* Fond animé */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  text-align: center;
+  background: linear-gradient(270deg, #ff00ff, #00ffff, #ffff00, #ff0000);
+  background-size: 800% 800%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Menu */
+nav {
+  background: rgba(0,0,0,0.4);
+  padding: 15px;
+}
+
+nav a {
+  color: #00ffff;
+  margin: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+  color: yellow;
+  transform: scale(1.2);
+}
+
+/* Titre glitch */
+h1 {
+  position: relative;
+  color: cyan;
+  margin-top: 40px;
+  animation: fadeIn 2s ease forwards;
+  opacity: 0;
+}
+
+h1::after, h1::before {
+  content: "Bienvenue sur mon site";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  overflow: hidden;
+  color: magenta;
+  clip: rect(0, 900px, 0, 0);
+  animation: glitch 2s infinite linear alternate-reverse;
+}
+
+@keyframes glitch {
+  0% { clip: rect(0, 9999px, 0, 0); transform: translate(0px,0px);}
+  10% { clip: rect(5px, 9999px, 10px, 0); transform: translate(-2px,-2px);}
+  20% { clip: rect(10px, 9999px, 20px, 0); transform: translate(2px,2px);}
+  30% { clip: rect(15px, 9999px, 25px, 0); transform: translate(-2px,2px);}
+  40% { clip: rect(20px, 9999px, 30px, 0); transform: translate(2px,-2px);}
+  50% { clip: rect(0, 9999px, 0, 0); transform: translate(0,0);}
+  100% { clip: rect(0, 9999px, 0, 0); transform: translate(0,0);}
+}
+
+@keyframes fadeIn { to { opacity: 1; } }
+
+/* Image flottante */
+img {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Formulaire stylé */
+form {
+  margin-top: 30px;
+}
+
+input, textarea {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 300px;
+  border-radius: 5px;
+  border: none;
+}
+
+textarea { height: 100px; }
+
+form button {
+  background: #00ffff;
+  color: black;
+  padding: 12px 25px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+form button:hover { background: yellow; color: black; }
+
+/* Boutons interactifs */
+#extraButtons button {
+  background: #ff00ff;
+  color: white;
+  padding: 12px 20px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#extraButtons button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px yellow;
+}
+
+/* Messages */
+#response {
+  margin-top: 10px;
+  font-weight: bold;
+  color: yellow;
+}

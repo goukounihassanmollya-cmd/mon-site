@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mon premier site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Bienvenue sur mon site</h1>
+<p>Ceci est mon premier site web.</p>
+
+<button id="btn">Clique-moi</button>
+
+<script src="script.js"></script>
+</body>
+</html>
+<nav>
+  <a href="index.html">Accueil</a>
+  <a href="page2.html">Page 2</a>
+</nav>
+<img src="chat.png" width="300">
+<br><br>
+<form id="monFormulaire">
+  <input type="text" id="nom" placeholder="Écris ton nom">
+  <button type="submit">Envoyer</button>
+</form>
+<p id="message"></p>
+<br><br>
+<div id="extraButtons">
+  <button id="btn1">Clique-moi 1</button>
+  <button id="btn2">Clique-moi 2</button>
+  <button id="btn3">Clique-moi 3</button>
+</div>
+<p id="response"></p>
+h1 {
+  position: relative;
+  color: cyan;
+}
+
+h1::after, h1::before {
+  content: "Bienvenue sur mon site";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  overflow: hidden;
+  color: magenta;
+  clip: rect(0, 900px, 0, 0);
+  animation: glitch 2s infinite linear alternate-reverse;
+}
+
+@keyframes glitch {
+  0% { clip: rect(0, 9999px, 0, 0); transform: translate(0px,0px);}
+  10% { clip: rect(5px, 9999px, 10px, 0); transform: translate(-2px,-2px);}
+  20% { clip: rect(10px, 9999px, 20px, 0); transform: translate(2px,2px);}
+  30% { clip: rect(15px, 9999px, 25px, 0); transform: translate(-2px,2px);}
+  40% { clip: rect(20px, 9999px, 30px, 0); transform: translate(2px,-2px);}
+  50% { clip: rect(0, 9999px, 0, 0); transform: translate(0,0);}
+  100% { clip: rect(0, 9999px, 0, 0); transform: translate(0,0);}
+}
